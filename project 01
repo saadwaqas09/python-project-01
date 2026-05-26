@@ -1,0 +1,20 @@
+name = input("what is your name sir?")
+menu = "chai, coffee , malt "
+if name == "ali" :
+    print ("you are not welcome,get out!!!")
+    exit()
+else:
+    order = input(menu + " what would you like to get "+ name )
+quan = input ("how many " + order )
+prices = {
+    "chai": 100,
+    "coffee": 200,
+    "malt": 120
+}
+
+if order in prices:
+    print(f"${int(quan) * prices[order]}")
+else:
+    print("Order not found")
+
+print ("thanks for ordering")
